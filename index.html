@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retro Snake 8-Bit</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2+P&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Press Start 2P", cursive;
+        background-color: #0d0e15;
+      }
+      .neon-border {
+        box-shadow:
+          0 0 15px #10b981,
+          inset 0 0 15px #10b981;
+      }
+    </style>
+  </head>
+  <body class="flex flex-col items-center justify-center min-h-screen text-white overflow-hidden">
+    <div class="text-center mb-6">
+      <h1 class="text-2xl md:text-4xl text-emerald-400 drop-shadow-[0_0_10px_rgba(16,185,129,0.6)]">SNAKE_8_BIT</h1>
+      <p class="text-[10px] text-gray-400 mt-2">Gunakan Tombol Panah / WASD untuk Bergerak</p>
+    </div>
+
+    <div class="flex justify-between w-[400px] max-w-full px-2 mb-2 text-xs">
+      <div>SCORE: <span id="score">0</span></div>
+      <div>HIGH: <span id="high-score">0</span></div>
+    </div>
+
+    <canvas id="gameCanvas" width="400" height="400" class="bg-gray-900 border-4 border-emerald-500 neon-border rounded"></canvas>
+
+    <div class="mt-6">
+      <button id="startBtn" class="bg-emerald-600 hover:bg-emerald-500 text-xs px-4 py-3 rounded border-b-4 border-emerald-800 active:border-b-0 transition-all">START / RESTART</button>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>
